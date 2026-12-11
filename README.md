@@ -1,48 +1,45 @@
-<h1 align="center">Hi, I'm Seif 👋</h1>
-
-<p align="center">
-  <b>Software engineer in Cairo.</b> Frontend-focused full stack.<br/>
-  I build fast, animated, bilingual web products with Next.js, TypeScript and GSAP.
-</p>
-
-<p align="center">
-  <a href="https://seifeldinsameh.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-seifeldinsameh.dev-111111?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/seif-eldin-sameh/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-seif--eldin--sameh-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:seiffsameh00@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-seiffsameh00@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-</p>
-
-### What I've shipped
-
-- **Adawy Group:** 31 brand apps on one platform
-- **ABS Courier:** 10,000+ daily users
-- **Golden Hornet Software:** 8+ client projects at once
-- **Exception Designs:** 100+ landing pages
-
-### What I work with
+<a href="https://seifeldinsameh.dev"><img src="assets/hero.svg" width="100%" alt="Seif Eldin Sameh, software engineer in Cairo. Notes to self."></a>
 
 <p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
-  <img alt="GSAP" src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black">
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<a href="https://seifeldinsameh.dev"><img src="assets/btn-site.svg" height="44" alt="Enter the portfolio"></a>
+<a href="https://www.linkedin.com/in/seif-eldin-sameh/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:seiffsameh00@gmail.com"><img src="assets/btn-mail.svg" height="44" alt="Write to me"></a>
 </p>
 
-### Right now
+<img src="assets/label-contracts.svg" width="100%" alt="The contracts">
 
-- Building multi-tenant platforms and the design systems behind them
-- Writing about frontend craft on [LinkedIn](https://www.linkedin.com/in/seif-eldin-sameh/)
+<p>
+<a href="https://seifeldinsameh.dev"><img src="assets/contract-01.svg" width="49%" alt="Contract 01, The Hundred"></a>
+<a href="https://seifeldinsameh.dev"><img src="assets/contract-02.svg" width="49%" alt="Contract 02, The Eight-Armed"></a>
+<a href="https://seifeldinsameh.dev"><img src="assets/contract-03.svg" width="49%" alt="Contract 03, The Weight"></a>
+<a href="https://seifeldinsameh.dev"><img src="assets/contract-04.svg" width="49%" alt="Contract 04, The Thirty-One"></a>
+</p>
 
-### Selected work
+<details>
+<summary><b>Read the debriefs</b></summary>
+<br>
 
-- [**Final Touch Interior**](https://final-touch-interior.vercel.app) · site rebuilt on Next.js with a new brand
-- [**NutriFix**](https://nutrifix-health-fitness.vercel.app) · health and fitness web app
+**01 · The Hundred** · Exception Designs  
+Frontend developer at Exception Designs, 2021 to 2022. Shipped 100+ landing pages and cut load times by 30%. Built storefronts, carts and checkouts.
 
-More case studies live on [seifeldinsameh.dev](https://seifeldinsameh.dev).
+**02 · The Eight-Armed** · Golden Hornet Software  
+Software engineer at Golden Hornet Software, 2022 to 2024. Ran 8+ client projects at the same time and mentored 6 developers.
 
-<sub><i>Read the error before you read the fix.</i></sub>
+**03 · The Weight** · ABS Courier  
+Frontend team lead at ABS Courier, 2024 to 2026, with a team of three. Took Lighthouse from 62 to 94 for 10,000+ daily users, improved Core Web Vitals by 40% and made deliveries a quarter faster.
+
+**04 · The Thirty-One** · Adawy Group  
+Team lead at Adawy Group since June 2026, with a team that is growing. 31 brand apps on one platform: sites, brand pages and shops for the whole group.
+
+</details>
+
+<img src="assets/tools.svg" width="100%" alt="Tools: TypeScript, React, Next.js, Tailwind CSS, GSAP, Three.js, Node.js, NestJS, PostgreSQL, Docker">
+
+<img src="assets/label-work.svg" width="100%" alt="Selected work">
+
+<p>
+<a href="https://final-touch-interior.vercel.app"><img src="assets/work-1.svg" width="49%" alt="Final Touch Interior"></a>
+<a href="https://nutrifix-health-fitness.vercel.app"><img src="assets/work-2.svg" width="49%" alt="NutriFix"></a>
+</p>
+
+<a href="https://seifeldinsameh.dev"><img src="assets/footer.svg" width="100%" alt="Leave the place easier to change than you found it."></a>
