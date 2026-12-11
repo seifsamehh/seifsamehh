@@ -6,7 +6,7 @@
 <a href="mailto:seiffsameh00@gmail.com"><img src="assets/btn-mail.svg" height="44" alt="Write to me"></a>
 </p>
 
-<img src="assets/label-contracts.svg" width="100%" alt="The contracts">
+<img src="assets/section-contracts.svg" width="100%" alt="The contracts">
 
 <p>
 <a href="https://seifeldinsameh.dev"><img src="assets/contract-01.svg" width="49%" alt="Contract 01, The Hundred"></a>
@@ -35,11 +35,11 @@ Team lead at Adawy Group since June 2026, with a team that is growing. 31 brand 
 
 <img src="assets/tools.svg" width="100%" alt="Tools: TypeScript, React, Next.js, Tailwind CSS, GSAP, Three.js, Node.js, NestJS, PostgreSQL, Docker">
 
-<img src="assets/label-work.svg" width="100%" alt="Selected work">
+<img src="assets/section-work.svg" width="100%" alt="Selected work">
 
 <p>
-<a href="https://final-touch-interior.vercel.app"><img src="assets/work-1.svg" width="49%" alt="Final Touch Interior"></a>
-<a href="https://nutrifix-health-fitness.vercel.app"><img src="assets/work-2.svg" width="49%" alt="NutriFix"></a>
+<a href="https://final-touch-interior.vercel.app"><img src="assets/project-1.svg" width="49%" alt="Final Touch Interior"></a>
+<a href="https://nutrifix-health-fitness.vercel.app"><img src="assets/project-2.svg" width="49%" alt="NutriFix"></a>
 </p>
 
 <a href="https://seifeldinsameh.dev"><img src="assets/footer.svg" width="100%" alt="Leave the place easier to change than you found it."></a>
