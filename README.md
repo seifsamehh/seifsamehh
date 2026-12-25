@@ -1,45 +1,75 @@
-<a href="https://seifeldinsameh.dev"><img src="assets/hero.svg" width="100%" alt="Seif Eldin Sameh, software engineer in Cairo. Notes to self."></a>
+<a href="https://seifeldinsameh.dev"><picture><source media="(max-width: 1011px)" srcset="assets/v3/hero-phone.svg"><img src="assets/v3/hero.svg" width="100%" alt="Seif Eldin Sameh. Software engineer and team lead. Adawy Group, Cairo. On the web since 2021."></picture></a>
 
 <p>
-<a href="https://seifeldinsameh.dev"><img src="assets/btn-site.svg" height="44" alt="Enter the portfolio"></a>
-<a href="https://www.linkedin.com/in/seif-eldin-sameh/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
-<a href="mailto:seiffsameh00@gmail.com"><img src="assets/btn-mail.svg" height="44" alt="Write to me"></a>
+<a href="https://seifeldinsameh.dev"><img src="assets/v3/btn-site.svg" height="46" alt="Enter the site"></a>
+<a href="https://www.linkedin.com/in/seif-eldin-sameh/"><img src="assets/v3/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
+<a href="mailto:seiffsameh00@gmail.com"><img src="assets/v3/btn-mail.svg" height="46" alt="Email"></a>
 </p>
 
-<img src="assets/section-contracts.svg" width="100%" alt="The contracts">
+I lead a team, and I build the part of the web people touch. React and Next.js, TypeScript and Node.js, and Three.js and GSAP where a page should move.
+
+## Work
+
+<a href="https://follmark.com/en"><picture><source media="(max-width: 1011px)" srcset="assets/v3/work-follmark-phone.webp"><img src="assets/v3/work-follmark.webp" width="100%" alt="Follmark. Class is over. The work isn’t."></picture></a>
 
 <p>
-<a href="https://seifeldinsameh.dev"><img src="assets/contract-01.svg" width="49%" alt="Contract 01, The Hundred"></a>
-<a href="https://seifeldinsameh.dev"><img src="assets/contract-02.svg" width="49%" alt="Contract 02, The Eight-Armed"></a>
-<a href="https://seifeldinsameh.dev"><img src="assets/contract-03.svg" width="49%" alt="Contract 03, The Weight"></a>
-<a href="https://seifeldinsameh.dev"><img src="assets/contract-04.svg" width="49%" alt="Contract 04, The Thirty-One"></a>
+<a href="https://pavlin.it.com"><img src="assets/v3/work-pavlin.webp" width="418" alt="Pavlin. A fashion house with a peacock at the door."></a>
+<a href="https://yafta-studio.vercel.app/en"><img src="assets/v3/work-yafta.webp" width="418" alt="Yafta Studio. Bold ideas, made visible."></a>
+<a href="https://corbel-concept.vercel.app"><img src="assets/v3/work-corbel.webp" width="418" alt="Corbel. Stone blocks that build the page as you scroll."></a>
+<a href="https://final-touch-design.vercel.app/en"><img src="assets/v3/work-finaltouch.webp" width="418" alt="Final Touch. From bare walls to the last chair."></a>
 </p>
+
+## Before I build, I ask.
 
 <details>
-<summary><b>Read the debriefs</b></summary>
+<summary><b>Who owns the truth?</b></summary>
 <br>
 
-**01 · The Hundred** · Exception Designs  
-Frontend developer at Exception Designs, 2021 to 2022. Shipped 100+ landing pages and cut load times by 30%. Built storefronts, carts and checkouts.
-
-**02 · The Eight-Armed** · Golden Hornet Software  
-Software engineer at Golden Hornet Software, 2022 to 2024. Ran 8+ client projects at the same time and mentored 6 developers.
-
-**03 · The Weight** · ABS Courier  
-Frontend team lead at ABS Courier, 2024 to 2026, with a team of three. Took Lighthouse from 62 to 94 for 10,000+ daily users, improved Core Web Vitals by 40% and made deliveries a quarter faster.
-
-**04 · The Thirty-One** · Adawy Group  
-Team lead at Adawy Group since June 2026, with a team that is growing. 31 brand apps on one platform: sites, brand pages and shops for the whole group.
+In Mahsoom, my platform for small businesses, the shop does. A query that names no shop gets no rows.
 
 </details>
 
-<img src="assets/tools.svg" width="100%" alt="Tools: TypeScript, React, Next.js, Tailwind CSS, GSAP, Three.js, Node.js, NestJS, PostgreSQL, Docker">
+<details>
+<summary><b>What happens at 10,000?</b></summary>
+<br>
 
-<img src="assets/section-work.svg" width="100%" alt="Selected work">
+An index. In sorted rows, each look throws half away.
 
-<p>
-<a href="https://final-touch-interior.vercel.app"><img src="assets/project-1.svg" width="49%" alt="Final Touch Interior"></a>
-<a href="https://nutrifix-health-fitness.vercel.app"><img src="assets/project-2.svg" width="49%" alt="NutriFix"></a>
-</p>
+</details>
 
-<a href="https://seifeldinsameh.dev"><img src="assets/footer.svg" width="100%" alt="Leave the place easier to change than you found it."></a>
+<details>
+<summary><b>What breaks first?</b></summary>
+<br>
+
+The same event arriving twice. In Mahsoom each one leaves a receipt, so it runs once.
+
+</details>
+
+<details>
+<summary><b>One codebase, or thirty-one?</b></summary>
+<br>
+
+Adawy Group needed 31 brand apps, and people to keep them alive.
+
+**What I turned down.** Thirty-one repos. Each one is simple, but every shared fix has to ship thirty-one times.
+
+**What changed.** One repo, shared packages, three tiers of site. A fix lands once and reaches every brand.
+
+**What it cost.** A careless change to a shared package can break them all, so that layer moves slowly.
+
+</details>
+
+## Experience
+
+**Adawy Group** · Team Lead, since 2026<br>31 brand apps on one architecture I drew: one repo, shared packages, three tiers.
+
+**ABS Courier** · Frontend Team Lead, 2024 to 2026<br>94 Lighthouse score, up from 62, on a portal my team of three built for 10,000 people a day.
+
+**Golden Hornet** · Software Engineer, 2022 to 2024<br>8 projects at once, six developers mentored, and reviews in half the time.
+
+**Exception Designs** · Frontend Developer, 2021 to 2022<br>100+ landing pages, with load time cut by 30%.
+
+
+Some of the people I mentored are now at noon, Deloitte, PwC and others.
+
+**Let’s talk.** [seifeldinsameh.dev](https://seifeldinsameh.dev) · [LinkedIn](https://www.linkedin.com/in/seif-eldin-sameh/) · [Email](mailto:seiffsameh00@gmail.com)
